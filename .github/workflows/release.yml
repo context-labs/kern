@@ -45,11 +45,11 @@ jobs:
     strategy:
       matrix:
         include:
-          - runner: depot-ubuntu-latest-arm
+          - runner: ubuntu-24.04-arm
             name: kern-linux-arm64
-          - runner: depot-ubuntu-latest
+          - runner: ubuntu-latest
             name: kern-linux-x64
-          - runner: depot-macos-latest
+          - runner: macos-latest
             name: kern-darwin-arm64
     runs-on: ${{ matrix.runner }}
     steps:
